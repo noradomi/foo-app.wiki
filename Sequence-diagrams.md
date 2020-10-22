@@ -18,44 +18,44 @@
 
 ### 1.1 Sign in
 
-![signin](../media/sequence-diagrams/login/login.png)
+![signin](https://github.com/NoRaDoMi/foo-app/blob/feature/unit-test-and-benchmark-api/media/sequence-diagrams/login/login.png)
 
 ### 1.2. Log out
 
-![logout](../media/sequence-diagrams/logout/logout.png)
+![logout](https://github.com/NoRaDoMi/foo-app/blob/feature/unit-test-and-benchmark-api/media/sequence-diagrams/logout/logout.png)
 
 ### 1.3. Sign up
 
-![register](../media/sequence-diagrams/register/register.png)
+![register](https://github.com/NoRaDoMi/foo-app/blob/feature/unit-test-and-benchmark-api/media/sequence-diagrams/register/register.png)
 
 ### 1.4. View list users
 
-![viewlistusers](../media/sequence-diagrams/viewlistusers/viewlistusers.png)
+![viewlistusers](https://github.com/NoRaDoMi/foo-app/blob/feature/unit-test-and-benchmark-api/media/sequence-diagrams/viewlistusers/viewlistusers.png)
 
 ### 1.5. Chat single
 
-![chatsingle](../media/sequence-diagrams/chatsingle/chatsingle.png)
+![chatsingle](https://github.com/NoRaDoMi/foo-app/blob/feature/unit-test-and-benchmark-api/media/sequence-diagrams/chatsingle/chatsingle.png)
 
 ### 1.6. View balance
 
-![viewbalance](../media/sequence-diagrams/view-balance/view-balance.png)
+![viewbalance](https://github.com/NoRaDoMi/foo-app/blob/feature/unit-test-and-benchmark-api/media/sequence-diagrams/view-balance/view-balance.png)
 
 ### 1.7. Transfer money
 
-![transfermoney](../media/sequence-diagrams/transfer-money/transfer-money.png)
+![transfermoney](https://github.com/NoRaDoMi/foo-app/blob/feature/unit-test-and-benchmark-api/media/sequence-diagrams/transfer-money/transfer-money.png)
 
 ### 1.8. View history
 
-![viewtransactionshistory](../media/sequence-diagrams/view-history/view-history.png)
+![viewtransactionshistory](https://github.com/NoRaDoMi/foo-app/blob/feature/unit-test-and-benchmark-api/media/sequence-diagrams/view-history/view-history.png)
 
 ### 1.9. View notifications
 
-![viewnotifications](../media/sequence-diagrams/view-notifications/view-notifications.png)
+![viewnotifications](https://github.com/NoRaDoMi/foo-app/blob/feature/unit-test-and-benchmark-api/media/sequence-diagrams/view-notifications/view-notifications.png)
 
 ### 1.10. Clear unread notifications
 
-![clear-unread-notifications](../media/sequence-diagrams/clear-unread-notifications/clear-unread-notifications.png)
+![clear-unread-notifications](https://github.com/NoRaDoMi/foo-app/blob/feature/unit-test-and-benchmark-api/media/sequence-diagrams/clear-unread-notifications/clear-unread-notifications.png)
 
 ### 1.11. Remind transfer money
 
-![remind-transfer-money](../media/sequence-diagrams/remind-transfer/remind-transfer.png)
+![remind-transfer-money](https://github.com/NoRaDoMi/foo-app/blob/feature/unit-test-and-benchmark-api/media/sequence-diagrams/remind-transfer/remind-transfer.png)
