@@ -13,6 +13,7 @@
     - [1.9. View notifications](#19-view-notifications)
     - [1.10. Clear unread notifications](#110-clear-unread-notifications)
     - [1.11. Remind transfer money](#111-remind-transfer-money)
+  - [2. Database model](#2-database-model)
 
 ## 1. Sequence Diagrams
 
@@ -59,3 +60,7 @@
 ### 1.11. Remind transfer money
 
 ![remind-transfer-money](https://github.com/NoRaDoMi/foo-app/blob/feature/unit-test-and-benchmark-api/media/sequence-diagrams/remind-transfer/remind-transfer.png)
+
+## 2. Database model
+
+![database-fintech](https://github.com/NoRaDoMi/foo-app/blob/feature/unit-test-and-benchmark-api/media/database-model.png)
