@@ -27,6 +27,9 @@
 
 ## 3. Kịch bản
 
+- Hikari pool size: 9
+- Số lượng request song song: 20
+
 - Tạo 1000 users mẫu trong bảng users có id lần lượt từ 1 -> 1000,  với số dư ban đầu là 20.000.000 đ phục vụ cho benchmark.
 
 - Sử dụng `ghz` lần lượt call các hàm chức năng trong gRPC service bao gồm: TransferMoney, GetBalance và GetHistory.
