@@ -27,9 +27,6 @@
 
 ## 3. Kịch bản
 
-- Hikari pool size: 9
-- Số lượng request song song: 20
-
 - Tạo 1000 users mẫu trong bảng users có id lần lượt từ 1 -> 1000,  với số dư ban đầu là 20.000.000 đ phục vụ cho benchmark.
 
 - Sử dụng `ghz` lần lượt call các hàm chức năng trong gRPC service bao gồm: TransferMoney, GetBalance và GetHistory.
@@ -77,6 +74,9 @@
 - Thực hiện tương từ như trên nhưng chỉ thay đổi ở việc chọn random userId trong khoảng [1;1000] cho mỗi request đến.
 
 ## 4. Kết quả
+
+- Hikari pool size: 9
+- Số lượng request song song: 20
 
 ### 4.1. Transfer money
 
@@ -134,3 +134,8 @@
 | **RPS(req/s)** | **avg.latency(ms)** | **.99.latency(ms)** | **max.latency** |**Tổng thời gian (ms)** | 
 |--------------------------------|------------------------|----------------|---------------------|---------------------|
 |  5789.23        | 8.14                | 22.05               | 36.65           |345.47                 |
+
+## 5. Nhận xét
+
+- Hikari pool size ảnh hưởng khá lớn đến perfomance test
+- Số lượng request song song đến server thích hợp là 20
