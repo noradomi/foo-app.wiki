@@ -49,7 +49,7 @@
 
 #### c. Trường hợp tất cả user đều không đủe số dư thực hiện giao dịch
 
-- Set tât cả số dư của tât cả users trong bảng users bằng 0.
+- Set tât cả số dư của tất cả users trong bảng users bằng 0.
 - Thực hiện tương tự như trường hợp trên a.
 
 ### 3.2 Get balance
