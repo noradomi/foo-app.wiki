@@ -139,3 +139,5 @@
 
 - Hikari pool size ảnh hưởng khá lớn đến perfomance test
 - Số lượng request song song đến server thích hợp là 20
+- Chức năng Transfer Money có latency (P99) cao nhất do có nhiều bước xử lí cũng như lock khi kiểm tra số dư của người dùng và đặt biệt hàm Bcrypt kiểm tra password cũng làm tăng thời gian xử lý khá nhiều.
+- Chức năng Get Transfer History trong trường hợp có cache có throughput cao gấp ~ 1,7 lần so với trường hợp lấy dữ liệu trực tiếp từ database, cũng như latency (P99) giảm ½ lần.
